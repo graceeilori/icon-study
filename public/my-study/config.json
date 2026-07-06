@@ -104,6 +104,31 @@
       "type": "markdown",
       "path": "my-study/assets/minivlat-intro.md",
       "response": []
+    },
+    "icon-array-1": {
+      "meta": {
+        "difficulty": 3,
+        "chart": "IconArray"
+      },
+      "description": "A 10x10 icon array with a target ratio of 18%",
+      "instruction": "Look at the grid of icons. \n\nWhat percentage of the icons are highlighted?",
+      "type": "react-component",
+      "path": "my-study/assets/IconArray.tsx",
+      "response": [
+        {
+          "id": "iconArrayAnswer",
+          "prompt": "Your estimate (0-100):",
+          "required": true,
+          "location": "belowStimulus",
+          "type": "numerical",
+          "min": 0,
+          "max": 100
+        }
+      ],
+      "parameters": {
+        "totalIcons": 100,
+        "targetCount": 18
+      }
     }
   },
   "sequence": {
@@ -113,7 +138,8 @@
       "visualization-consent",
       "demographics-personal",
       "minivlat-intro",
-      "$mini-vlat.se.full"
+      "$mini-vlat.se.full",
+      "icon-array-1"
     ]
   }
 }
