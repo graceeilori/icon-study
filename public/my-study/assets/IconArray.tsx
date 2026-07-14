@@ -33,7 +33,15 @@ const IconTypeYAffected = () =>
         <path d="M16.0717 23.3584H19.7943V38.1454C19.7943 39.1697 18.961 40 17.933 40C16.905 40 16.0717 39.1697 16.0717 38.1454V23.3584Z" fill="#30355F" />
         <path d="M21.2028 23.3584H24.9255V38.1454C24.9255 39.1697 24.0921 40 23.0642 40C22.0362 40 21.2028 39.1697 21.2028 38.1454V23.3584Z" fill="#30355F" />
     </svg>
+const IconTypeZUnaffected = () =>
+    <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40" height="40" fill="#d9d9d9"/>
+</svg>
 
+const IconTypeZAffected = () =>
+    <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40" height="40" fill="#30355F"/>
+</svg>
 
 // lookup dictionary
 const ICON_REGISTRY: any = {
@@ -44,8 +52,12 @@ const ICON_REGISTRY: any = {
     y: {
         affected: IconTypeYAffected,
         unaffected: IconTypeYUnaffected
+    },
+    z: {
+        affected: IconTypeZAffected,
+        unaffected: IconTypeZUnaffected
     }
-};
+}
 
 const renderIcon = (iconSet: string, status: string, key: number) => {
     const family = ICON_REGISTRY[iconSet] || ICON_REGISTRY.y;
@@ -73,7 +85,7 @@ export default function IconArray({ parameters }: { parameters: any }) {
             style={{
                 display: 'grid',
                 gridTemplateColumns: `repeat(${gridColumns}, 1fr)`,
-                gap: '8px',
+                gap: '4px',
                 width: 'fit-content',
                 margin: '16px auto'
             }}
