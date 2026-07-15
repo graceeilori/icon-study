@@ -105,14 +105,14 @@
       "path": "my-study/assets/minivlat-intro.md",
       "response": []
     },
-    "icon-array-x": {
+    "icon-array-square": {
       "description": "A 10x10 icon array",
       "instruction": "What percentage of the icons are highlighted?",
       "type": "react-component",
       "path": "my-study/assets/IconArray.tsx",
       "response": [
         {
-          "id": "iconArrayXAnswer",
+          "id": "iconArraySquareAnswer",
           "prompt": "Your estimate (0-100):",
           "required": true,
           "location": "belowStimulus",
@@ -125,77 +125,11 @@
         "totalIcons": 100,
         "categories": [
           {
-            "iconSet": "x",
-            "status": "unaffected",
-            "count": 75
-          },
-          {
-            "iconSet": "x",
-            "status": "affected",
-            "count": 25
-          }
-        ]
-      }
-    },
-    "icon-array-y": {
-      "description": "A 10x10 icon array",
-      "instruction": "What percentage of the icons are highlighted?",
-      "type": "react-component",
-      "path": "my-study/assets/IconArray.tsx",
-      "response": [
-        {
-          "id": "iconArrayYAnswer",
-          "prompt": "Your estimate (0-100):",
-          "required": true,
-          "location": "belowStimulus",
-          "type": "numerical",
-          "min": 0,
-          "max": 100
-        }
-      ],
-      "parameters": {
-        "totalIcons": 100,
-        "categories": [
-          {
-            "iconSet": "y",
-            "status": "affected",
-            "count": 17
-          },
-          {
-            "iconSet": "y",
-            "status": "unaffected",
-            "count": 83
-          }
-        ]
-      }
-    },
-    "icon-array-s": {
-      "description": "A 10x10 icon array",
-      "instruction": "What percentage of the icons are highlighted?",
-      "type": "react-component",
-      "path": "my-study/assets/IconArray.tsx",
-      "response": [
-        {
-          "id": "iconArraySqAnswer",
-          "prompt": "Your estimate (0-100):",
-          "required": true,
-          "location": "belowStimulus",
-          "type": "numerical",
-          "min": 0,
-          "max": 100
-        }
-      ],
-      "parameters": {
-        "totalIcons": 100,
-        "categories": [
-          {
-            "iconSet": "s",
-            "status": "affected",
+            "color": "black",
             "count": 22
           },
           {
-            "iconSet": "s",
-            "status": "unaffected",
+            "color": "grey",
             "count": 78
           }
         ]
@@ -210,9 +144,7 @@
       "demographics-personal",
       "minivlat-intro",
       "$mini-vlat.se.full",
-      "icon-array-x",
-      "icon-array-y",
-      "icon-array-s"
+      "icon-array-square"
     ]
   }
 }
