@@ -34,14 +34,14 @@ const IconTypeYAffected = () =>
         <path d="M21.2028 23.3584H24.9255V38.1454C24.9255 39.1697 24.0921 40 23.0642 40C22.0362 40 21.2028 39.1697 21.2028 38.1454V23.3584Z" fill="#30355F" />
     </svg>
 const IconTypeZUnaffected = () =>
-    <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="40" height="40" fill="#d9d9d9"/>
-</svg>
+    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="48" height="48" fill="#d9d9d9" />
+    </svg>
 
 const IconTypeZAffected = () =>
-    <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="40" height="40" fill="#30355F"/>
-</svg>
+    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="48" height="48" fill="#1A1A1A" />
+    </svg>
 
 // lookup dictionary
 const ICON_REGISTRY: any = {
@@ -85,8 +85,7 @@ export default function IconArray({ parameters }: { parameters: any }) {
             style={{
                 display: 'grid',
                 gridTemplateColumns: `repeat(${gridColumns}, 1fr)`,
-                gap: '4px',
-                width: 'fit-content',
+                gap: '8px',
                 margin: '16px auto'
             }}
         >
