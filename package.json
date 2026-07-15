@@ -19,7 +19,9 @@
     "unittest": "vitest",
     "find-revisit-users": "bash scripts/find-revisit-users.sh",
     "preinstall": "node -e \"if(!/yarn\\.js$/.test(process.env.npm_execpath))throw new Error('Use yarn')\"",
-    "postinstall": "husky"
+    "postinstall": "husky",
+    "predeploy": "yarn build",
+    "deploy": "gh-pages -d build"
   },
   "lint-staged": {
     "*.{tsx,jsx,ts,js}": "yarn lint"
