@@ -33,12 +33,12 @@ const IconTypeYAffected = () =>
         <path d="M16.0717 23.3584H19.7943V38.1454C19.7943 39.1697 18.961 40 17.933 40C16.905 40 16.0717 39.1697 16.0717 38.1454V23.3584Z" fill="#30355F" />
         <path d="M21.2028 23.3584H24.9255V38.1454C24.9255 39.1697 24.0921 40 23.0642 40C22.0362 40 21.2028 39.1697 21.2028 38.1454V23.3584Z" fill="#30355F" />
     </svg>
-const IconTypeSqUnaffected = () =>
+const IconTypeSUnaffected = () =>
     <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect width="48" height="48" fill="#d9d9d9" />
     </svg>
 
-const IconTypeSqAffected = () =>
+const IconTypeSAffected = () =>
     <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect width="48" height="48" fill="#1A1A1A" />
     </svg>
@@ -53,9 +53,9 @@ const ICON_REGISTRY: any = {
         affected: IconTypeYAffected,
         unaffected: IconTypeYUnaffected
     },
-    sq: {
-        affected: IconTypeSqAffected,
-        unaffected: IconTypeSqUnaffected
+    s: {
+        affected: IconTypeSAffected,
+        unaffected: IconTypeSUnaffected
     }
 }
 
