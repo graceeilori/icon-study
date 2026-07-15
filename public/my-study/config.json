@@ -169,14 +169,14 @@
         ]
       }
     },
-    "icon-array-z": {
+    "icon-array-sq": {
       "description": "A 10x10 icon array",
       "instruction": "What percentage of the icons are highlighted?",
       "type": "react-component",
       "path": "my-study/assets/IconArray.tsx",
       "response": [
         {
-          "id": "iconArrayZAnswer",
+          "id": "iconArraySqAnswer",
           "prompt": "Your estimate (0-100):",
           "required": true,
           "location": "belowStimulus",
@@ -189,19 +189,18 @@
         "totalIcons": 100,
         "categories": [
           {
-            "iconSet": "z",
+            "iconSet": "sq",
             "status": "affected",
-            "count": 25
+            "count": 22
           },
           {
-            "iconSet": "z",
+            "iconSet": "sq",
             "status": "unaffected",
-            "count": 75
+            "count": 78
           }
         ]
       }
     }
-    
   },
   "sequence": {
     "order": "fixed",
@@ -213,7 +212,7 @@
       "$mini-vlat.se.full",
       "icon-array-x",
       "icon-array-y",
-      "icon-array-z"
+      "icon-array-sq"
     ]
   }
 }
